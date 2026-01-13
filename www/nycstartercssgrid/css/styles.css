@@ -1,0 +1,68 @@
+/* CSS for the NYC website */
+
+
+/*.lorem > * { /* just to outline all elements*/
+/*	border: 5px solid hotpink;
+	margin: 5px;
+	padding: 5px;
+}
+*/
+
+/*	******************************
+	 Modules (mostly reusable classes)
+	****************************** */
+
+.seperator{
+	padding-top: 30px;
+	padding-bottom: 30px;
+	border-bottom: 3px solid orange;
+}
+/*	******************************
+	 Layout (IDs and some Classes)
+	****************************** */
+.container {
+	margin: 0 auto;
+	width: 90%;
+	max-width: 1200px;
+}
+
+h2 {
+    color: grey;
+    padding: 15px;
+    display: inline-block; 
+    margin-right: 15px; 
+}
+
+section {
+	display: grid;
+	grid-template-columns: 1fr 1fr 1fr;
+}
+
+.side-by-side{
+	display: flex;
+	gap: 40px;
+	flex-wrap: wrap;
+}
+
+.side-by-side > *{
+	flex: 1 1 250px; /*grow shrink basis*/
+}
+.full-width{
+	flex-basis: 100%;
+	grid-column: 1 / 4; /*spans the column from just 1 sec to 4*/ 
+}
+
+nav ul {
+	list-style: none; /*gets rid of bullets*/
+	margin: 15px;
+	padding-left: 0;
+	display: flex;
+	flex-wrap: wrap;
+	gap: 20px;
+
+}
+
+/*	******************************
+	 State (JavaScript activated classes)
+	****************************** */
+

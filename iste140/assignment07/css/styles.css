@@ -1,0 +1,88 @@
+body { 
+    background-color: #F1E7E7;
+    font-family: 'Courier New', Courier, monospace; 
+    margin: 0; /* the body has 8px margin by default; typical to remove it */
+}
+
+header { 
+    background-color: #E69DB8; 
+    color: white;
+    margin-bottom: 15px;
+    padding: 15px;
+}
+
+h2 {
+    padding: 15px;
+}
+p { 
+    max-width: 110ch; 
+} 
+
+.about { 
+    background-color: #FFFECE;
+    color: black;
+    margin: 15px;
+    padding: 15px;
+    border: 6px solid #FFD0C7;
+}
+
+.container {
+	margin: 0 auto;
+	width: 90%;
+	max-width: 1200px;
+    display: grid;
+	grid-template-columns: 1fr 1fr 0fr; /*same as repeat(3, 1fr)*/
+    gap: 30px;
+}
+
+.early {
+    grid-column: 1 / span 2;
+}
+
+.beeimage {
+    grid-column: 1 / span 2;
+    width: 700px;
+}
+.frogs {
+    grid-column: 1 / span 2;
+}
+
+.about{
+    flex: 1;
+}
+
+.headinfo {
+    text-align: right;
+}
+
+.headImg{
+    float: right;
+}
+
+img{
+    border: 10px solid #E69DB8;
+    top: 50px;
+}
+
+footer {
+    background-color: #cbffe6;
+    color: black;
+    padding: 15px;
+}
+
+aside p {
+    background-color: #FFFECE;
+    color: black;
+    margin: 15px;
+    padding: 15px;
+    border: 6px solid #FFD0C7;
+}
+
+a:hover {
+    background-color: skyblue;
+  }
+
+a:visited {
+    color: darkblue;
+}
+

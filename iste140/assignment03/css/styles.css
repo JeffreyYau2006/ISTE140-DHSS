@@ -1,0 +1,28 @@
+body { 
+    color: #000000;
+    background-color: snow;
+}
+img {
+    float: right; /* do not use align="right" ever again! */
+    margin-left: 15px;
+}
+h1 { text-align: center; }
+h1, h2 {
+    color: #ff0000;
+    border-bottom: 1px solid black;
+}
+h3 {
+    color: #0011ff;
+}
+p {
+    border-left: 1px solid black;
+    padding-left: 15px;
+}
+strong { 
+    color: #4800ff;
+    font-family: 'Courier New', Courier, monospace; 
+}
+em { 
+    font-style: italic;
+    color: red; 
+}

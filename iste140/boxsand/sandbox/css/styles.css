@@ -1,0 +1,72 @@
+body { 
+    color: red; 
+    background: yellow;
+}
+
+h2 {
+    color: red;
+}
+
+a {
+    color: green;
+}
+
+a:hover { /* sudo class */
+    background-color: aqua;
+    color: red;
+}
+
+img, figure {
+    float: right;
+    padding: 10px;
+    border: 1px solid black;
+    background-color: white;
+    margin: 10px;
+}
+
+article figure img { /* more specific */
+    border: none;
+    padding: 0;
+    margin: initial;
+    
+}
+
+li {
+    background-color: white;
+}
+
+#superlist > li { /* target one level down */
+    background-color: orange;
+}
+
+li.loud {
+    border-width: 10px;
+}
+
+.loud {
+    color: red;
+    font-weight: bold;
+
+    /* border-width: 2px; /* width style color*/
+    /* border-style: solid; */
+    /* border-color: black; */
+
+    border: 2px solid black;
+} 
+
+.big {
+    font-size: 20px;
+}
+
+#lead {
+    color: blue;
+}
+
+.right, figure {
+    float: right;
+    margin-left: 20px;
+}
+
+.zebra li:nth-child(odd) {
+    background-color: gray;
+}

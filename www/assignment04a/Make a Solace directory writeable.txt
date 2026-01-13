@@ -1,0 +1,26 @@
+Make a Solace directory writeable.txt
+*************************************
+
+Login to Solace from your Terminal (or PowerShell)
+	ssh youruserid@solace.ist.rit.edu
+	[password]
+
+Change directory (cd) into Sites/iste-140
+
+Create a directory (mkdir): assignment04a
+
+Remove the setfacl ACL on the folder
+	setfacl -b .
+
+Grant group write access
+	chmod g+w .
+
+^this changes the directory access from "750" to "770"
+
+-------------------------------------
+Using your FTP software, copy the test script (create_text_file.php) to assignment04a
+
+Run the test script
+	http://solace.ist.rit.edu/~youruserid/iste-140/assignment04a/create_text_file.php
+
+If no error message, in your FTP software, refresh the dirctory and see the file: testfile.txt

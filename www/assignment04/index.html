@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Impact on the Animation Industry</title>
+</head>
+<body>
+    <h1>Views of AI in the Animation Industry Poll</h1>
+
+    <form method="post" action="https://wp.zybooks.com/form-viewer.php"> <!-- can also do get, look in slides-->
+
+        <div>
+            <label for="name">Name: </label>
+            <input type="text" name="name" id="name" placeholder="Name"> <!-- default accepts text information, matching the name with the for attribute in label (not the id)-->
+        </div>
+
+        <div> 
+            <label for="name">Email: </label>
+            <input type="email" name="email" id="email" placeholder="Email"> <!-- div divides-->
+        </div>
+
+        <div> 
+            <label for="name">Phone: </label>
+            <input type="tel" name="phone" id="phone" placeholder="#"> <!-- div divides, also tel for phone-->
+        </div>
+
+        <fieldset>
+            <legend>Form Questions</legend>
+            <h2> What are your views and predictions on how the use of AI in the animation industry will move forward?</h2>
+            <div>            
+                <input type="checkbox" name="reduce" id="reduce" value="Reduce">
+                <label for="reduce">AI will reduce jobs for Artists and Animators</label>
+            </div>
+
+            <div>            
+                <input type="checkbox" name="speed" id="speed" value="Speed">
+                <label for="speed">AI will provide great tools for Animators and could speed up the animation process</label>
+            </div>
+            
+            <div>            
+                <input type="checkbox" name="connection" id="connection" value="Connection">
+                <label for="connection">AI will and should not be used in the animation industry as more people crave human connection</label>
+            </div>
+    
+            <div>            
+                <input type="checkbox" name="prevalent" id="prevalent" value="Prevalent">
+                <label for="prevalent">AI will be prevalent in animation</label>
+            </div>
+
+            <div>            
+                <input type="checkbox" name="unsure" id="unsure" value="Unsure">
+                <label for="unsure">I am unsure about AI in the animation industry</label>
+            </div>
+
+            <h2> Should AI companies pay for copyrighted content they use to train their models?</h2>
+            <div>            
+                <input type="radio" name="booleanCopyright" id="nomoney" value="No Money">
+                <label for="nomoney">No, copyright holders wouldn’t get much money anyway, current laws are fine</label>
+            </div>
+
+            <div>            
+                <input type="radio" name="booleanCopyright" id="nofair" value="No its fair use">
+                <label for="nofair">No, it's fair use</label>
+            </div>
+            
+            <div>            
+                <input type="radio" name="booleanCopyright" id="yesunethical" value="Yes unethical">
+                <label for="yesunethical">Yes, it is unethical to take content without permission from the owner, no matter what part of the content is apart of</label>
+            </div>
+            
+            <div>            
+                <input type="radio" name="booleanCopyright" id="yesfair" value="Yes not fair use"> <!--ids have to be unique, names have to be identical, have to be identical is because radio buttons need to work as a group-->
+                <label for="yesfair">Yes, it is not fair use</label> <!--ids have to match for= -->
+            </div>
+
+            <h2> How do you feel about AI in the animation industry?</h2>
+            <div>            
+                <input type="radio" name="booleanIndustry" id="embraced" value="Embraced">
+                <label for="embraced">It should be embraced</label>
+            </div>
+
+            <div>            
+                <input type="radio" name="booleanIndustry" id="shouldNotBelong" value="Should not belong">
+                <label for="shouldNotBelong">It should not belong in the animation industry</label>
+            </div>
+            
+            <div>            
+                <input type="radio" name="booleanIndustry" id="tools" value="Tools">
+                <label for="tools">It has its place for tools, but it shouldn't be fully generating art</label>
+            </div>
+            
+            <div>            
+                <input type="radio" name="booleanIndustry" id="unsure" value="Unsure"> <!--ids have to be unique, names have to be identical, have to be identical is because radio buttons need to work as a group-->
+                <label for="unsure">Unsure</label> <!--ids have to match for= -->
+            </div>
+
+        </fieldset>
+
+        <div>            
+            <label for="howfell">Additional thoughts about the impact of AI on the animation industry</label> <br>
+            <textarea name="thoughts" id="thoughts"></textarea> <!--dont put anything in between -->
+        </div>
+         
+        <div>
+            <input type="submit" name="submit" id="submit" value="Submit">
+        </div>
+
+    </form>
+    
+</body>
+</html>

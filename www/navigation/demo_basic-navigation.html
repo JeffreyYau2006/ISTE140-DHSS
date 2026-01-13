@@ -1,0 +1,67 @@
+<!doctype html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<title>Navigation Demo</title>
+
+	<style>
+		#main-menu ul {
+			list-style-type: none; /*get rids of bullets*/
+			padding-left: 0; /*gets rid of padding on the left*/
+			margin: 0; /*typical - get rid of the margin*/
+
+			display: flex; /*3. create side-by-side layout*/
+			gap: 10px;
+			justify-content: center; /*more options too, not just center, search for more*/
+		}
+
+		#main-menu a {
+			text-decoration: none; /* 2. typical - removes default syles for*/
+
+			display: block; /*turns inline to block*/
+			border: 1px solid black; 
+			padding: 5px 10px;
+			color: black;
+		}
+		#main-menu a:hover {
+			color: white;
+			background-color: black;
+		}
+
+		/*current page highlighter*/
+		#main-menu a.is-current { /*anchorTAG.is-current, so this is very specific, doing just .iscurrent is fine, but add anchor for very specific*/
+			color: white;
+			background-color: brown; /*since this is very specific, it won't get overriden by hover https://specificity.keegan.st/*/
+		}
+
+		
+	</style>
+</head>
+
+<body>
+
+<h1>Navigation Demo</h1>
+
+<nav id = "main-menu">
+	<ul>
+		<li><a href="#">Home</a></li>
+		<li><a class="is-current" href="#">Products</a></li>
+		<li><a href="#">Services</a></li>
+		<li><a href="#">Contact Us</a></li>
+	</ul>
+</nav>
+
+<h2>Products</h2>
+
+<p><a href="#">Lorem ipsum dolor sit amet</a>, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
+
+<h2>Another unordered list</h2>
+<ul>
+	<li>Be careful</li>
+	<li>When styling the menu</li>
+	<li>Don't accidentally style other ULs</li>
+	<li>Like this one</li>
+</ul>
+
+</body>
+</html>

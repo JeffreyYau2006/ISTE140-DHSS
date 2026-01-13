@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./css/styles.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bxslider@4.2.17/dist/jquery.bxslider.min.css">
+    <title>Jeffrey Yau - Project 3 Homepage</title>
+</head>
+<body>
+    <header class="headcontainer">
+        <img class = "logo" src="images/ritbrand.png" alt="Rochester Institute of Technology Logo">
+        <h1>Jeffrey Yau | ISTE 140  </h1>
+
+    </header>
+
+    <div class="slider"> 
+        <img class = "impact" src="images/impact.png" alt="The Impact of Ai">
+        <img class = "impact" src="images/mickey.png" alt="mickey mouse">
+    </div>
+    
+    <nav id = "main-menu">
+        <ul>
+            <li><a class="is-current" href="#home">Home</a></li>
+            <li><a href="./project3/index.html">Intro</a></li>
+            <li><a href="./project3/index.html#economic">Economic</a></li>
+            <li><a href="./project3/index.html#copyright">Copyright</a></li>
+            <li><a href="./project3/index.html#interpolation">Interpolation</a></li>
+            <li><a href="./project3/index.html#conclusion">Conclusion</a></li>
+            <li><a href="./project3/index.html#sources">Sources</a></li>
+        </ul>
+    </nav>
+
+
+
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.1.1/jquery.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bxslider@4.2.17/dist/jquery.bxslider.min.js"></script>
+    
+    <script>
+        $(".slider").bxSlider({
+            slideWidth: 1520,// whatever width of
+            speed: 5000,
+            pause: 7000,
+            auto: true
+        });
+    </script>
+
+</body>
+</html>

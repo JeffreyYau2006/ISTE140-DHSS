@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Layout Demo 0</title>
+	<style>
+    /*  ****************************
+      Style for demo purposes only
+      **************************** */
+    body { 
+      font-family: sans-serif; 
+      margin: 0; /* the body has 8px margin by default; typical to remove it */
+    }
+
+    header { 
+      background-color: #1e3bfc; 
+      color: white;
+      margin-bottom: 15px;
+      padding: 15px;
+    }
+    header h1 { margin-top: 0; }
+
+    p { max-width: 70ch; } /* ...even if not necessary, good to have */
+
+    .item {
+      background-color: #1EAAFC;
+      color: #fff;
+      margin: 15px; /* ...remove this when using flex or grid; use 'gap' instead */
+      padding: 15px;
+      border: 6px solid #171717;
+      border-radius: 10px;
+    }
+    /* ******
+    container trick
+    */
+    .container {
+      margin: 0 auto;
+      width: 90%;
+      max-width: 900px;
+
+      display: flex; /* the vertical */
+      gap: wrap; /*gap only works with display flex or display grid*/
+    }
+	</style>
+</head>
+<body>
+
+  <header>
+    <h1>Layout Demo 0</h1>
+    <div>Natural document flow (single column; no layout)</div>
+  </header>
+
+  <!--EDITED-->
+  <div class="container">
+
+
+  <!--EDITED-->
+    <!-- Important: don't use DIVs with real content; use semantic tags instead! -->
+
+    <div class="item item1">
+      <h2>item 1</h2>
+      <p>Lorem ipsum dolor sit amet. Natus aspernatur ut alias ipsum totam, nobis nam ex veritatis.</p>
+    </div>
+
+    <div class="item item2">
+      <h2>item 2</h2>
+      <p>Lorem ipsum</p>
+    </div>
+
+    <div class="item item3">
+      <h2>item 3</h2>
+      <p>Lorem ipsum dolor sit amet, aspernatur ut alias ipsum totam.</p>
+    </div>
+
+    <div class="item item4">
+      <h2>item 4</h2>
+      <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Natus aspernatur ut alias ipsum totam, nobis nam ex veritatis.</p>
+    </div>
+
+    <div class="item item5">
+      <h2>item 5</h2>
+      <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Natus aspernatur ut alias ipsum totam, nobis nam ex veritatis.</p>
+    </div>
+
+    <div class="item item6">
+      <h2>item 6</h2>
+      Lorem ipsum dolor sit amet</p>
+    </div>
+
+    <div class="item item7">
+      <h2>item 7</h2>
+      <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Natus aspernatur ut alias ipsum totam, nobis nam ex veritatis. Lorem ipsum dolor sit amet, consectetur adipisicing elit. Natus aspernatur ut alias ipsum totam, nobis nam ex veritatis. Lorem ipsum dolor sit amet, consectetur adipisicing elit. Natus aspernatur ut alias ipsum totam, nobis nam ex veritatis.</p>
+    </div>
+  </div><!--.container-->
+</body>
+</html>

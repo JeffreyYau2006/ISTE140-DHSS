@@ -1,0 +1,47 @@
+
+body { 
+    color: #000000;
+    background-color: snow;
+
+}
+img {
+    float: right; 
+    margin-left: 15px;
+}
+h1 { text-align: center; }
+h1, h2 {
+    color: #ff0000;
+    border-bottom: 1px solid black;
+    box-shadow: 51px 10px;
+}
+
+p {
+    border-left: 1px solid black;
+    padding-left: 15px;
+    background: rgb(17, 5, 245);
+    background: linear-gradient(90deg, rgb(22, 10, 255) 0%, rgba(9,9,121,1) 39%, rgba(0,212,255,1) 100%);
+}
+strong { 
+    color: #4800ff;
+    font-family: 'Courier New', Courier, monospace; 
+}
+em { 
+    font-style: italic;
+    color: red; 
+}
+
+ul.headinfo, h3{
+    color: purple;
+}
+
+a:hover {
+    background-color: skyblue;
+  }
+
+li:nth-child(odd) {
+    background-color: gray;
+}
+
+li:nth-child(even) {
+    background-color: yellow;
+}

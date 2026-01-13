@@ -1,0 +1,80 @@
+/* CSS for the NYC website */
+
+/*	******************************
+	 Base (mostly HTML selectors)
+	****************************** */
+body {
+	background-image: url(../images/nyc-seal.png);
+	background-repeat: no-repeat;
+	background-attachment: fixed;
+	background-size: 175px 175px;
+	background-position: top center;
+}
+h1, h2, h3, h4, h5, h6, th {
+	margin-top: 0;
+	color: black;
+	font-family: Helvetica, Arial, sans-serif;
+	font-size: 1.3em;
+	text-align: left;
+}
+h2 {
+	background-color: #9F9438;
+	opacity: 0.7;
+	box-shadow: 5px 5px 10px 0 #cccccc;
+	border-radius: 5px;
+	color: white;
+	letter-spacing: 1px;
+	font-weight: normal;
+	padding: 10px;
+
+	/* background image… */
+	background-image: url("../images/seal-bullet.png");
+	background-repeat: no-repeat;     
+	background-position: 10px center;
+	padding-left: 50px;
+}
+p, ol, ul, td {
+  color: #525252;
+  font-family: Palatino, "Palatino Linotype", "Palatino LT STD", "Book Antiqua", Georgia, serif;
+  font-size: 1em;
+  line-height: 1.5em;
+/*  max-width: 70ch;*/
+}
+img { 
+	border: 1px solid black; 
+/*	width: 100%; */
+}
+
+/* ------- Links -------- */
+a {
+	text-decoration: underline;
+	color: black;
+}
+a:hover {
+	color: white;
+	background: #BBB576;
+}
+
+/* ------- Table -------- */
+table { width: 100%; }
+th { 
+	height: 2.8em; 
+	background-color: white;
+}
+tr { background-color: #a3a3a3; }
+tr:nth-child(odd) { background-color: #d3d3d3; }
+td { padding: 8px; }
+
+/* ----- Page Header ----- */
+header { 
+	margin: 15px; 
+	font-size: 1.7em;
+}
+
+/* ----- Page Footer ----- */
+footer { 
+	line-height: 1.4em;
+	text-align: center;
+	margin: 20px 0; 
+	font-size: 0.7em;
+}

@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>DAC Simulator</title>
+  <style>
+    #voltageGraph {
+      border: 6px solid black;
+      
+    }
+  </style>
+</head>
+<body>
+  <h1>Digital to Analog Converter</h1>
+
+      <h2>4-bit Input</h2>
+      <p><strong>Voltage Output:</strong> <span id="voltageDisplay">0.00</span> V</p>
+      <canvas id="voltageGraph" width="600" height="200"></canvas>
+    
+
+      <h2>R/2nR Binary-Weighted-Input DAC</h2>
+      <p class="bits" id="bitDisplay"></p>
+
+      <p class="resistor">8R 4R 2R 1R</p>
+      <img src="circuitdiagram.png" alt="me">
+
+
+  <script>
+    const voltageDisplay = document.getElementById('voltageDisplay');
+    const bitDisplay = document.getElementById('bitDisplay');
+    const canvas = document.getElementById('voltageGraph');
+    const ctx = canvas.getContext('2d');
+    
+    // CONSTANTS
+    const BIT_RESOLUTION = 4;
+    const STEP_VOLTAGE = 0.5;
+    const MAX_BINARY = Math.pow(2, BIT_RESOLUTION) - 1;
+    const MIN_VOLTAGE = -STEP_VOLTAGE * MAX_BINARY; // -7.5V
+  
+    let voltageData = [];
+    let currentVoltage = 0;
+  
+    function createBitButtons() {
+      bitDisplay.innerHTML = '';
+      for (let i = 0; i < BIT_RESOLUTION; i++) {
+        const button = document.createElement('button');
+        button.className = 'bit';
+        button.textContent = '0';
+        button.dataset.index = i;
+  
+        button.addEventListener('click', () => {
+          button.textContent = button.textContent === '0' ? '1' : '0';
+          updateVoltage(); // update voltage on toggle
+        });
+  
+        bitDisplay.appendChild(button);
+      }
+    }
+  
+    function getBinaryFromButtons() {
+      return [...bitDisplay.children]
+        .map(btn => btn.textContent)
+        .join('');
+    }
+  
+    function calculateVoltage(binaryStr) {
+      const decimalValue = parseInt(binaryStr, 2);
+      return -STEP_VOLTAGE * decimalValue;
+    }
+  
+    function updateVoltage() {
+      const binaryStr = getBinaryFromButtons();
+      currentVoltage = calculateVoltage(binaryStr);
+      voltageDisplay.textContent = currentVoltage.toFixed(2);
+  
+      [...bitDisplay.children].forEach(btn => {
+        btn.className = 'bit ' + (btn.textContent === '1' ? 'on' : '');
+      });
+    }
+  
+    function drawGraph() {
+      voltageData.push(currentVoltage);
+      if (voltageData.length > 100) voltageData.shift();
+  
+      ctx.clearRect(0, 0, canvas.width, canvas.height);
+  
+      ctx.beginPath();
+      for (let i = 0; i < voltageData.length; i++) {
+        const x = (i / 100) * canvas.width;
+        const voltage = voltageData[i];
+        const y = ((-voltage) / -MIN_VOLTAGE) * canvas.height; // map 0 to top, -7.5 to bottom
+        if (i === 0) {
+          ctx.moveTo(x, y);
+        } else {
+          ctx.lineTo(x, y);
+        }
+      }
+      ctx.strokeStyle = 'blue';
+      ctx.lineWidth = 2;
+      ctx.stroke();
+    }
+  
+    // Set up everything
+    createBitButtons();
+    updateVoltage();
+  
+    // Update the graph every 200ms
+    setInterval(() => {
+      drawGraph();
+    }, 200);
+  </script>
+  
+  
+</body>
+</html>

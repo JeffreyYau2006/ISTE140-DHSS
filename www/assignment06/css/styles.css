@@ -1,0 +1,70 @@
+body { 
+    background-color: #F1E7E7;
+    font-family: 'Courier New', Courier, monospace; 
+    margin: 0; /* the body has 8px margin by default; typical to remove it */
+}
+
+header { 
+    background-color: #E69DB8; 
+    color: white;
+    margin-bottom: 15px;
+    padding: 15px;
+}
+
+h2 {
+    padding: 15px;
+}
+p { 
+    max-width: 110ch; 
+} 
+
+.about { 
+    background-color: #FFFECE;
+    color: black;
+    margin: 15px;
+    padding: 15px;
+    border: 6px solid #FFD0C7;
+}
+
+.container {
+    display: flex; 
+    gap: wrap; 
+    flex-wrap: wrap;
+    justify-content: space-between;
+    padding: 15px;
+}
+
+.about{
+    flex: 1;
+}
+
+.headImg{
+    float: right;
+}
+
+img{
+    border: 10px solid #E69DB8;
+    top: 50px;
+}
+
+footer {
+    background-color: #cbffe6;
+    color: black;
+    padding: 15px;
+}
+
+aside p {
+    background-color: #FFFECE;
+    color: black;
+    margin: 15px;
+    padding: 15px;
+    border: 6px solid #FFD0C7;
+}
+
+a:hover {
+    background-color: skyblue;
+  }
+
+a:visited {
+    color: darkblue;
+}

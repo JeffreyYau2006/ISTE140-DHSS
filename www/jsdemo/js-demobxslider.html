@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>JavaScript BX Slider jQuery demo</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bxslider@4.2.17/dist/jquery.bxslider.min.css">
+
+</head>
+<body>
+
+    <h1>JavaScript BX Slider jQuery demo</h1>
+
+    <div class="slider"> 
+        <img src="./../images/dubAnimated.gif">
+        <img src="../images/dubdubdub.jpg">
+        <img src="../images/melol.png">
+        <img src="../images/mebutdum.png">
+    </div>
+
+
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.1.1/jquery.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bxslider@4.2.17/dist/jquery.bxslider.min.js"></script>
+
+<script>
+    $(".slider").bxSlider({
+        slideWidth: 400, // whatever width of
+        speed: 40,
+        pause: 200,
+        auto: true
+    });
+</script>
+
+</body>
+</html>

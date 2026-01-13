@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <title>JavaScript Toggle Demo (Event Listener)</title>
+
+</head>
+<body>
+
+<h1>JavaScript Toggle Demo (Event Listener)</h1>
+
+<button id="toggler">Click to show/hide the bear</button>
+<br><br>
+<img id="peek-a-boo" src="http://placebear.com/200/200" alt="bear">
+
+<script>
+    var toggle_button = document.getElementById("toggler");
+    var toggle_element = document.getElementById("peek-a-boo");
+    toggle_element.style.display = 'block';
+
+    function toggleElement(e) {
+        if (e.style.display == 'none') {
+            e.style.display = 'block'
+        }
+        else {
+            e.style.display = 'none'
+        }
+    };
+
+    toggle_button.addEventListener("click", function(){
+        toggleElement(toggle_element)
+    });
+
+</script>
+
+
+
+
+</body>
+</html>

@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bxslider@4.2.17/dist/jquery.bxslider.min.css">
+
+
+	<link rel="stylesheet" href="css/styles.css">
+	<title>Nocturne Oddities</title>
+</head>
+<body>
+
+	<div id="banner">
+		<header>
+			<h1>Nocturne Oddities</h1>
+			<div>Artifacts Unearthed from Forgotten Corners of the World</div>
+		</header>
+
+		<form method="post" action="#">
+			<label for="search">Search</label>
+			<input type="text" name="search" id="search" placeholder="Search artifacts, legends, or keywords...">
+		</form>
+	</div>
+
+	<nav id="main-menu">
+		<ul>
+			<li><a href="#">Home</a></li>
+			<li><a href="#">About</a></li>
+			<li><a href="#">Catalog</a></li>
+			<li><a href="#">Contact</a></li>
+		</ul>
+	</nav>
+
+	<aside id="hero" class="seperator">
+		<div class="slider">
+			<img src="images/stone-archway.png" alt="A moss-covered stone archway standing in a moonlit forest, with a misty path leading through it into the shadows.">
+			<img src="images/nursery-window.png" alt="A cracked window in a dark room, with a glowing red vial on the sill and a blurred handprint on the glass.">
+			<img src="images/golden-armory.png" alt="A golden suit of armor displayed in a candlelit stone chamber, flanked by columns and a crest-engraved shield.">
+			<img src="images/crimson-corridor.png" alt="A decaying hallway lined with rotting red wallpaper and lit by wall-mounted candelabras, with a dust-covered floor.">
+			<img src="images/submerged-temple.png" alt="An underwater stone chamber with ancient columns, a spiral-eyed creature statue, and bioluminescent torchlight.">
+		</div>
+
+		<p>At Nocturne Oddities, we collect objects that blur the line between reality and myth. Our curated selection evokes the dreamlike world of Guillermo del Toro’s films — equal parts wonder and unease. Every piece tells a story you won’t fully understand, and that’s by design. Inspired by the magical realism and gothic horror of del Toro’s universe, we believe magic and mystery are never far from reach — if you’re willing to look closely.</p>
+	</aside>
+
+	<main class="seperator">
+		<h2>Products</h2>
+
+		<div class="container">
+			<div class="product">
+				<h3 class="items">The Faun’s Key</h3>
+				<img class="items" src="images/fauns-key.png" alt="An antique brass key with curling, root-like ornamentation, resting on a dark wooden surface.">
+				<p class="items">Forged in the shape of curling roots and thorns, this key once opened a stone portal between the mortal world and a forgotten kingdom. It responds not to force, but to fate — and only in the hands of those who still believe in magic.</p>
+				<a class="items" href="#">Unlock the forgotten realm</a>
+			</div>
+
+			<div class="product">
+				<h3 class="items">The Elixir of Santi</h3>
+				<img class="items" src="images/elixir-santi.png" alt="A small glass vial filled with cloudy red liquid, sealed and resting on a stone shelf in dim lighting.">
+				<p class="items">Distilled from ingredients once hidden in an orphanage cellar, this cloudy vial carries the bitter scent of rust and regret. Said to preserve memory and to call back what should have stayed at rest.</p>
+				<a class="items" href="#">Unbottle the past</a>
+			</div>
+
+			<div class="product">
+				<h3 class="items">The Occultist’s Gauntlet</h3>
+				<img class="items" src="images/occultists-gauntlet.png" alt="A blackened leather gauntlet with engraved brass filigree and a central red gemstone, lying on a wooden background.">
+				<p class="items">This scorched metal glove once belonged to a warlock who tried to awaken the Golden Army. Embedded with crimson runes, it amplifies touch into destruction. Best left behind glass.</p>
+				<a class="items" href="#">Touch the myth</a>
+			</div>
+
+			<div class="product">
+				<h3 class="items">The Amphibian God’s Scale</h3>
+				<img class="items" src="images/amphibian-gods-scale.png" alt="A glowing iridescent scale suspended in liquid inside a sealed glass vial with a cork top.">
+				<p class="items">A single scale, preserved in a vial of saline, shimmers with impossible color. It was recovered from a tank long since dismantled, said to have once held a deity mistaken for a specimen.</p>
+				<a class="items" href="#">See what breathes below</a>
+			</div>
+
+			<div class="product">
+				<h3 class="items">The Crimson Heirloom</h3>
+				<img class="items" src="images/crimson-heirloom.png" alt="A tarnished brass locket hanging from a chain, sealed with old red wax and resting against a dark backdrop.">
+				<p class="items">This Victorian locket, sealed shut with dried clay, was recovered from beneath the red-soaked soil of Allerdale Hall. Its contents whisper at night.</p>
+				<a class="items" href="#">Dig into the crimson past</a>
+			</div>
+		</div>
+	</main>
+
+	<footer class="seperator">
+		<div>&copy; 2025 Nocturne Oddities. All inquiries must be whispered, not shouted.</div>
+	</footer>
+
+<!-- JS section, below -->
+
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.1.1/jquery.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bxslider@4.2.17/dist/jquery.bxslider.min.js"></script>
+
+<script>
+	$(".slider").bxSlider({
+		slideWidth: 320,// whatever width of
+		auto: true
+	});
+</script>
+
+</body>
+</html>

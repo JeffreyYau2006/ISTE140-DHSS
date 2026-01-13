@@ -1,0 +1,119 @@
+body {
+	background-image: url(../images/ritpngtransparent.png);
+	background-repeat: no-repeat;
+	background-attachment: fixed;
+	background-size: 150px 150px;
+	background-position: center center;
+
+    font-family: Arial, Helvetica, sans-serif;
+   
+}
+
+.container {
+	margin: 0 auto;
+	width: 90%;
+	max-width: 1200px;
+    display: grid;
+	grid-template-columns: 1fr 1fr 0fr; /*same as repeat(3, 1fr)*/
+    gap: 30px;
+}
+
+.seperator{
+	padding-top: 30px;
+	padding-bottom: 30px;
+	border-bottom: 3px solid orange;
+}
+
+header { 
+    background-color: orange; 
+    color: black;
+    padding: 15px;
+    border: 10px solid orange;
+
+    position: sticky;
+    top: 0px;
+}
+  
+
+h1, h2 {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.logo {
+    position: absolute;
+    top: -1px;
+    right: 16px;
+    border: none;
+}
+
+.impact {
+    border: 10px solid #3a1f04; 
+}
+
+img {
+    border: 10px solid orange; 
+    max-width: 100%;
+}
+
+
+footer {
+    border: 10px solid lightgray;
+    background-color: lightgray;
+    color: black;
+    padding: 15px;
+}
+
+.body1 {
+   grid-column: 2 / span 2;
+}
+
+.intro {
+    grid-column: 1/ span 3;
+}
+
+a:hover {
+    background-color: yellow;
+  }
+
+a:visited {
+    color: brown;
+}
+
+.headcontainer {
+    display: grid;
+	grid-template-columns: 1fr 1fr 1fr; /*same as repeat(3, 1fr)*/
+
+}
+
+#main-menu ul {
+    list-style-type: none; /*get rids of bullets*/
+    padding-left: 0; /*gets rid of padding on the left*/
+    margin: 0; /*typical - get rid of the margin*/
+
+    display: flex; /*3. create side-by-side layout*/
+    gap: 10px;
+    justify-content: center; /*more options too, not just center, search for more*/
+}
+
+#main-menu a {
+    text-decoration: none; /* 2. typical - removes default syles for*/
+
+    display: block; /*turns inline to block*/
+    border: 1px solid black; 
+    padding: 5px 10px;
+    color: black;
+}
+#main-menu a:hover {
+    color: white;
+    background-color: black;
+}
+
+/*current page highlighter*/
+#main-menu a.is-current { /*anchorTAG.is-current, so this is very specific, doing just .iscurrent is fine, but add anchor for very specific*/
+    color: white;
+    background-color: brown; /*since this is very specific, it won't get overriden by hover https://specificity.keegan.st/*/
+}
+
+html {
+    scroll-behavior: smooth;
+}
